@@ -131,7 +131,3 @@ A execução em Linux com Python 3.14.10 e pytest 9.2.0 aprovou os **8 testes**.
 ## Autor
 
 João Guilherme da Silva · [GitHub](https://github.com/joaoguiilhermeJ)
-
-## Licença
-
-[MIT](LICENSE).
