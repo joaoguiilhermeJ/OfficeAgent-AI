@@ -1,0 +1,7 @@
+pandas>=2.3.3,<4
+openpyxl>=3.1.5,<4
+defusedxml>=0.7.1,<1
+streamlit>=1.54,<2
+openai>=2,<3
+python-dotenv>=1,<2
+pytest>=8,<10
